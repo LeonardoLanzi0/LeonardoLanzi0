@@ -1,6 +1,6 @@
 # Leonardo Lanzi Souza
 
-**Logística | Análise de Dados | Business Intelligence**
+**Logística | Análise de Dados | Business Intelligence | Artificial intelligence **
 
 Sou estudante de Informática para Negócios e atuo na área administrativa de logística. Tenho experiência com acompanhamento de operações, tratamento de informações, indicadores e elaboração de relatórios. Estou direcionando minha carreira para Análise de Dados e BI, com foco em transformar dados em informações úteis para a tomada de decisão.
 
